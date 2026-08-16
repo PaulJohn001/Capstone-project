@@ -88,9 +88,6 @@ Overall, the findings were consistent with a **phishing-based malware delivery a
 ## Author
 
 **Paul John Oluwasegun**
-
-* **Cohort:** Karatu 2025 Semester
 * **Project Date:** 31 May 2026
-* **Student ID:** ALT/SOE/025/3639
 * **Email:** pjohn4248@gmail.com
 
